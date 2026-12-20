@@ -13,7 +13,7 @@ license-files = ["LICENSE"]
 authors = [{ name = "John Wylie" }]
 keywords = ["effects", "shaders", "webgl", "kaleidoscope", "bloom", "glow", "blur", "trails", "crt", "glitch", "games", "education", "pyodide"]
 classifiers = [
-    "Development Status :: 1 - Planning",
+    "Development Status :: 4 - Beta",
     "Intended Audience :: Education",
     "Intended Audience :: Developers",
     "Operating System :: OS Independent",
@@ -24,6 +24,12 @@ classifiers = [
     "Topic :: Education",
 ]
 dependencies = ["pyctures>=0.2.0"]
+
+[project.urls]
+Homepage = "https://www.circuitry.dev/visualfx"
+Source = "https://github.com/johnwylie70/pyvisualfx"
+Issues = "https://github.com/johnwylie70/pyvisualfx/issues"
+Changelog = "https://github.com/johnwylie70/pyvisualfx/blob/main/CHANGELOG.md"
 
 [tool.setuptools]
 package-dir = { "" = "src" }
